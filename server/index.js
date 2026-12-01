@@ -106,5 +106,5 @@ server.on("error", (err) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`teebox running at http://localhost:${PORT}`);
+  process.stdout.write(`teebox running at http://localhost:${PORT}\n`);
 });
