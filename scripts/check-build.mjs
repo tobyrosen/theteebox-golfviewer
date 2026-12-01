@@ -16,4 +16,6 @@ for (const file of files) {
   execFileSync(process.execPath, ["--check", file], { stdio: "pipe" });
 }
 
-console.log(`syntax check passed (${files.length} JavaScript files)`);
+process.stdout.write(
+  `syntax check passed (${files.length} JavaScript files)\n`,
+);
