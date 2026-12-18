@@ -117,3 +117,10 @@ test("adapter registry has unique IDs and a deterministic fallback", () => {
   assert.equal(getAdapter("liv").id, "liv");
   assert.equal(getAdapter("missing"), ADAPTERS[0]);
 });
+
+test("ESPN adapter returns an empty leaderboard for a JSON null response", () => {
+  const result = adapter.parse("null");
+
+  assert.equal(result.columns[0].key, "pos");
+  assert.deepEqual(result.rows, []);
+});
