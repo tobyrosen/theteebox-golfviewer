@@ -27,7 +27,7 @@ function parseFactory(_league) {
       return { columns: COLUMNS, rows: [] };
     }
 
-    const event = (data.events || [])[0];
+    const event = (data?.events || [])[0];
     if (!event) return { columns: COLUMNS, rows: [] };
 
     const competition = (event.competitions || [])[0];
